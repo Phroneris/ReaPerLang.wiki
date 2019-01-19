@@ -2,7 +2,7 @@
 ReaPerLang v1.06
 ====
 
-![Demo](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/tool/demo/img/demo.gif)
+![Demo](https://github.com/Phroneris/ReaPerLang/blob/develop/demo/img/demo.gif)
 
 
 ## 概要
@@ -17,7 +17,7 @@ ReaPerLang v1.06
 + **行対行**の状態になることで、訳すべき行の選択や template との比較が簡単・効率的になる。  
   例: [Notepad++](https://notepad-plus-plus.org/) の分割表示機能で、2 つのファイルを同時に開いて `縦スクロールを同期` して閲覧。
 
-  ![Line to Line](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/tool/demo/img/line2line.gif)
+  ![Line to Line](https://github.com/Phroneris/ReaPerLang/blob/develop/demo/img/line2line.gif)
 
 
 ## インストール/アンインストール
@@ -97,7 +97,7 @@ ReaPerLang v1.06
 + You will get a new "work-optimized" Langpack file which is **line-to-line** to compare with the template easily and select lines to translate efficiently.  
   (i.e. Open files in [Notepad++](https://notepad-plus-plus.org/) by multiple view and enable `Synchronise Vertical Scrolling`)
 
-  ![Line to Line](https://github.com/Phroneris/ReaperJPN-Phroneris/blob/develop/tool/demo/img/line2line.gif)
+  ![Line to Line](https://github.com/Phroneris/ReaPerLang/blob/develop/demo/img/line2line.gif)
 
 
 ## Install/Uninstall
@@ -159,7 +159,7 @@ All are `*.txt`, UTF-8.
 
 ----
 
-## ビルド (Build)
+## ビルド環境 (What I used to build)
 
 + Windows 7 Professional 64bit
 + Strawberry Perl (64-bit) 5.24.0.1-64bit
