@@ -1,0 +1,21 @@
+[ReaPerLang ReadMe](https://github.com/Phroneris/ReaPerLang/wiki)
++ 日本語
+  - [概要](https://github.com/Phroneris/ReaPerLang/wiki#概要)
+  - [使う理由](https://github.com/Phroneris/ReaPerLang/wiki#使う理由)
+  - [インストール/アンインストール](https://github.com/Phroneris/ReaPerLang/wiki#インストールアンインストール)
+  - [必要なもの](https://github.com/Phroneris/ReaPerLang/wiki#必要なもの)
+  - [得られるもの](https://github.com/Phroneris/ReaPerLang/wiki#得られるもの)
+  - [モード](https://github.com/Phroneris/ReaPerLang/wiki#モード)
+  - [諸注意](https://github.com/Phroneris/ReaPerLang/wiki#諸注意)
++ English
+  - [Overview](https://github.com/Phroneris/ReaPerLang/wiki#overview)
+  - [Why ReaPerLang?](https://github.com/Phroneris/ReaPerLang/wiki#why-reaperlang)
+  - [Install/Uninstall](https://github.com/Phroneris/ReaPerLang/wiki#installuninstall)
+  - [Requirement](https://github.com/Phroneris/ReaPerLang/wiki#requirement)
+  - [Outputs](https://github.com/Phroneris/ReaPerLang/wiki#outputs)
+  - [Modes](https://github.com/Phroneris/ReaPerLang/wiki#modes)
+  - [Tips](https://github.com/Phroneris/ReaPerLang/wiki#tips)
++ [ビルド (Build)](https://github.com/Phroneris/ReaPerLang/wiki#ビルド-build)
++ [ライセンス (License)](https://github.com/Phroneris/ReaPerLang/wiki#ライセンス-license)
++ [作者 (Author)](https://github.com/Phroneris/ReaPerLang/wiki#作者-author)
+
