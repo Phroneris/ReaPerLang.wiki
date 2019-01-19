@@ -15,7 +15,7 @@
   - [Outputs](https://github.com/Phroneris/ReaPerLang/wiki#outputs)
   - [Modes](https://github.com/Phroneris/ReaPerLang/wiki#modes)
   - [Tips](https://github.com/Phroneris/ReaPerLang/wiki#tips)
-+ [ビルド (Build)](https://github.com/Phroneris/ReaPerLang/wiki#ビルド-build)
++ [ビルド (Build)](https://github.com/Phroneris/ReaPerLang/wiki##ビルド環境-what-i-used-to-build)
 + [ライセンス (License)](https://github.com/Phroneris/ReaPerLang/wiki#ライセンス-license)
 + [作者 (Author)](https://github.com/Phroneris/ReaPerLang/wiki#作者-author)
 
