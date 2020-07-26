@@ -74,7 +74,7 @@ ReaPerLang v1.11
 + 文書冒頭の概要部も移植され、その際最新テンプレートの概要部の行数も自動的に揃えられる。
 + テンプレート側のファイル命名則が微妙に一致しない場合（v501 以前がそう）、事前に手修正よろしく。
 + `;/` で始まるテンプレート側の行は翻訳済み行と同様に移植されるので、コメントアウトに利用可能。
-+ この RPL は翻訳作業をやりやすくするためのものであって、公式 merge tool みたいに LangPack へ要素を追加するようなものではない。むしろ**削る**。
++ このソフトは翻訳作業をやりやすくするためのものであって、公式 merge tool みたいに LangPack へ要素を追加するようなものではない。むしろ**削る**。
 + `/demo` フォルダに、簡単なサンプルと私の実用履歴が収められている。このソフトの動作を理解する参考になることを祈る。
 
 
@@ -86,9 +86,9 @@ ReaPerLang v1.11
 ## Overview
 
 + A LangPack tends to be a mess by repeated works and use of the official merge tool.  
-  This tool updates it as a **line-to-line** one which fits to the newest REAPER template.
+  This tool updates it as a **line-to-line** one which fits to the latest REAPER template (official `reaper*.ReaperLangPack`) file.
 + On optimization, lost translations in the template will be moved to a `missing` file.
-+ A `tmpl_crr` file will be also output as a line-to-line template with `5CA1E00000000000=` scaling lines.  
++ The latest template will be also output as a new line-to-line file with `5CA1E00000000000=` scaling lines.  
   Make use of it for your comparative translation.
 
 
@@ -108,20 +108,20 @@ Just execute directly or delete its folder.
 
 ## Requirement
 
-+ [ReaPerLang](https://github.com/Phroneris/ReaPerLang/releases)
++ [ReaPerLang](https://github.com/Phroneris/ReaPerLang/releases) itself
 
-The following must be `*.txt`, UTF-8 and placed in the same path as ReaPerLang.
+The following must be UTF-8 and placed in the same path as ReaPerLang.
 + LangPack file
-+ The newest template file
++ The latest template file
 + Older template file ("repeater mode" only)
 
 
 ## Outputs
 
-All are `*.txt`, UTF-8.
-+ A `_*_lng_new` file (Optimized LangPack file)
-+ A `_*_lng_missing` file
-+ A `_*_tmpl_crr` file
+All are UTF-8.
++ An optimized LangPack file
++ A `missing` file
++ The latest and optimized template file
 
 
 ## Modes
@@ -133,11 +133,13 @@ All are `*.txt`, UTF-8.
   This tool simply executes the conversion as above.
 + Note that all optional translations which originally begins with `;^` will be discarded.
 + You need a LangPack file and the newest template file to adapt to.
++ Each name of output files will begin with `_0_`.
 
 ### "Repeater mode"
 + For those who want to update a LangPack file which had been adapted by this tool ever and have been translated manually further.
 + Optional translations will be preserved even after processing.
 + To use this mode, you need not only an old LangPack and the newest template, but also an old template file (just as downloaded [here](https://forum.cockos.com/showpost.php?p=860566&postcount=1)) used on previous conversion.  
++ Each name of output files will begin with `_1_`.
 
 
 ## Opsion for `missing` file
@@ -146,15 +148,14 @@ All are `*.txt`, UTF-8.
 
 ## Tips
 
-+ Output Files will be overwritten.
++ Output files will have different names from inputs, but any existing files with the same names as outputs will be overwritten.
 + I don't check behavior on non-Windows OS or non-Japanese environment.  
   If the command line gets some garblings, editing `my $enc_os = 'cp932';` to utf8 could help.
-+ The description area on the top of your file will also be transferred and one in the `tmpl_crr` will be forced to have as many lines as it.
-+ If template naming differs a bit from `template_reaper[version].ReaperLangPack.txt` (like v501 or before), fix manually in advance.
++ The description area on the top of your file will also be transferred and one in the output template will be forced to have as many lines as it.
++ If template naming differs a bit (like v501 or before), fix manually in advance.
 + Lines beggining with `;/` in LangPack will also be transferred just like translated ones, so you can use them as some commentouts.
-+ This tool is to make translation work easier, not to add something to a LangPack like the official merge tool (RPL trims rather).  
-  To release a LangPack file to apply to REAPER finally, the following flow may be nice:  
-  Optimize (RPL) -> translate -> merge (official tool) -> release
++ ReaPerLang is a software to make translation work easier, not to add something to a LangPack like the official merge tool (it **trims** rather).
++ The `/demo` folder contains simple examples and my actual use cases. I hope they help you to understand this software.
 
 
 ----
