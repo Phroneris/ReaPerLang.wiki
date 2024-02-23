@@ -307,6 +307,7 @@ All are UTF-8.
 ## ビルド環境 (My Build Environment)
 
 - Windows 10 Home 64-bit
+- berrybrew 1.41
 - Strawberry Perl 5.36.1
 - PAR::Packer 1.061
 - `/source/buildexe.bat`
